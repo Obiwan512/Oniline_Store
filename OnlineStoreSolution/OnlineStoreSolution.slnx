@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OnlineStore.API/OnlineStore.API.csproj" />
+  <Project Path="OnlineStore.Domain/OnlineStore.Domain.csproj" Id="fcacfdbe-af26-4534-9efd-1d240451514c" />
+  <Project Path="OnlineStore.Infrastructure/OnlineStore.Infrastructure.csproj" Id="d6210081-3103-4ca8-9683-0f3d144348bf" />
+  <Project Path="OnlineStore.Web/OnlineStore.Web.csproj" />
+</Solution>

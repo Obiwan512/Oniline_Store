@@ -1,0 +1,639 @@
+/* ============================================
+   MODERN DARK THEME - PREMIUM DESIGN SYSTEM
+   Replace your existing site.css with this
+   ============================================ */
+
+:root {
+    /* Dark Color Palette */
+    --bg-primary: #0f1419;
+    --bg-secondary: #1a1f2e;
+    --bg-tertiary: #242938;
+    --bg-card: #1e2533;
+    --bg-elevated: #252b3d;
+    /* Accent Colors */
+    --accent-blue: #3b82f6;
+    --accent-purple: #8b5cf6;
+    --accent-success: #10b981;
+    --accent-danger: #ef4444;
+    /* Text Colors */
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    /* Effects */
+    --gradient-primary: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    --shadow-glow: 0 0 40px rgba(59, 130, 246, 0.2);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================
+   BASE RESET
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    background-color: var(--bg-primary) !important;
+    background-image: radial-gradient(circle at 20% 30%, rgba(59, 130, 246, 0.06) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.06) 0%, transparent 50%);
+    color: var(--text-primary) !important;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+    /* Grid Pattern Overlay */
+    body::after {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: linear-gradient(rgba(59, 130, 246, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(59, 130, 246, 0.02) 1px, transparent 1px);
+        background-size: 50px 50px;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+.container, main {
+    position: relative;
+    z-index: 1;
+}
+
+/* ============================================
+   NAVBAR - Glass Morphism
+   ============================================ */
+.navbar {
+    background-color: rgba(26, 31, 46, 0.85) !important;
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid rgba(59, 130, 246, 0.15);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+    padding: 1rem 0 !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem !important;
+    font-weight: 800 !important;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+    .navbar-brand i {
+        -webkit-text-fill-color: var(--accent-blue);
+        color: var(--accent-blue);
+        filter: drop-shadow(0 0 10px rgba(59, 130, 246, 0.5));
+    }
+
+.nav-link {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+    transition: var(--transition);
+    position: relative;
+}
+
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: var(--gradient-primary);
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+    }
+
+    .nav-link:hover {
+        color: var(--text-primary) !important;
+    }
+
+        .nav-link:hover::after {
+            width: 80%;
+        }
+
+/* Cart Badge Glow */
+.cart-badge {
+    background: var(--gradient-primary) !important;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.8);
+    }
+}
+
+/* Admin Button */
+.admin-btn {
+    background: transparent !important;
+    border: 2px solid var(--accent-danger) !important;
+    color: var(--accent-danger) !important;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+    .admin-btn::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        background: var(--accent-danger);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        transition: width 0.4s ease, height 0.4s ease;
+        z-index: 0;
+    }
+
+    .admin-btn:hover::before {
+        width: 300px;
+        height: 300px;
+    }
+
+    .admin-btn:hover {
+        color: white !important;
+        box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+    }
+
+    .admin-btn i, .admin-btn span {
+        position: relative;
+        z-index: 1;
+    }
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero-gradient {
+    background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-tertiary) 100%) !important;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 32px !important;
+    padding: 4rem 3rem !important;
+    margin-bottom: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+    .hero-gradient::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 200%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+        animation: hero-shimmer 3s ease-in-out infinite;
+    }
+
+@keyframes hero-shimmer {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.hero-gradient h1,
+.hero-gradient .display-1,
+.hero-gradient .display-2,
+.hero-gradient .display-3,
+.hero-gradient .display-4 {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900 !important;
+    letter-spacing: -0.02em;
+}
+
+.hero-gradient .lead {
+    color: var(--text-secondary) !important;
+}
+
+/* ============================================
+   PRODUCT CARDS
+   ============================================ */
+.product-card,
+.card {
+    background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-tertiary) 100%) !important;
+    border: 1px solid rgba(59, 130, 246, 0.15) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+    .product-card::before,
+    .card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .product-card:hover,
+    .card:hover {
+        transform: translateY(-12px) scale(1.02);
+        border-color: rgba(59, 130, 246, 0.4) !important;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), var(--shadow-glow);
+    }
+
+        .product-card:hover::before,
+        .card:hover::before {
+            opacity: 1;
+        }
+
+.card-body,
+.card-header,
+.card-footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* Image Wrapper */
+.img-wrapper {
+    background: linear-gradient(135deg, #1a1f35 0%, #0f1419 100%) !important;
+    margin: 1rem;
+    border-radius: 20px;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+    .img-wrapper::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 150%;
+        height: 150%;
+        background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+        transform: translate(-50%, -50%);
+        opacity: 0;
+        transition: opacity 0.5s ease;
+    }
+
+.product-card:hover .img-wrapper::after {
+    opacity: 1;
+}
+
+.img-wrapper img {
+    max-height: 85%;
+    max-width: 85%;
+    object-fit: contain;
+    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5));
+}
+
+.product-card:hover .img-wrapper img {
+    transform: scale(1.15) rotate(3deg);
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+.product-name,
+.card-title,
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary) !important;
+}
+
+.price-tag,
+.text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800 !important;
+}
+
+.text-muted,
+.text-secondary {
+    color: var(--text-secondary) !important;
+}
+
+.badge-category,
+.badge {
+    background: rgba(59, 130, 246, 0.15) !important;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: var(--accent-blue) !important;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+    .badge.bg-info {
+        background: rgba(59, 130, 246, 0.2) !important;
+        color: #60a5fa !important;
+        border: 1px solid rgba(59, 130, 246, 0.4);
+    }
+
+    .badge.bg-success {
+        background: rgba(16, 185, 129, 0.2) !important;
+        color: #34d399 !important;
+        border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+
+    .badge.bg-danger {
+        background: rgba(239, 68, 68, 0.2) !important;
+        color: #f87171 !important;
+        border: 1px solid rgba(239, 68, 68, 0.4);
+    }
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.buy-button,
+.btn-primary {
+    background: var(--gradient-primary) !important;
+    border: none !important;
+    border-radius: 16px;
+    padding: 0.8rem 1.5rem;
+    font-weight: 700;
+    transition: var(--transition);
+    box-shadow: 0 4px 16px rgba(59, 130, 246, 0.3);
+    position: relative;
+    overflow: hidden;
+    color: white !important;
+}
+
+    .buy-button::before,
+    .btn-primary::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        transition: left 0.6s ease;
+    }
+
+    .buy-button:hover::before,
+    .btn-primary:hover::before {
+        left: 100%;
+    }
+
+    .buy-button:hover,
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(59, 130, 246, 0.5), var(--shadow-glow);
+    }
+
+.btn-success {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    border: none !important;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.3);
+    color: white !important;
+}
+
+    .btn-success:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(16, 185, 129, 0.5);
+    }
+
+.btn-outline-dark,
+.btn-outline-secondary {
+    background: transparent !important;
+    border: 2px solid rgba(226, 232, 240, 0.2) !important;
+    color: var(--text-primary) !important;
+    border-radius: 16px;
+    transition: var(--transition);
+}
+
+    .btn-outline-dark:hover,
+    .btn-outline-secondary:hover {
+        background: rgba(59, 130, 246, 0.1) !important;
+        border-color: var(--accent-blue) !important;
+        color: white !important;
+    }
+
+.btn-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
+}
+
+    .btn-danger:hover {
+        box-shadow: 0 8px 24px rgba(239, 68, 68, 0.5);
+    }
+
+/* ============================================
+   ALERTS
+   ============================================ */
+.alert {
+    border: none !important;
+    border-radius: 20px !important;
+    border-left: 4px solid !important;
+    backdrop-filter: blur(10px);
+}
+
+.alert-success {
+    background: rgba(16, 185, 129, 0.15) !important;
+    border-left-color: var(--accent-success) !important;
+    color: #34d399 !important;
+}
+
+.alert-danger {
+    background: rgba(239, 68, 68, 0.15) !important;
+    border-left-color: var(--accent-danger) !important;
+    color: #f87171 !important;
+}
+
+.alert-info {
+    background: rgba(59, 130, 246, 0.15) !important;
+    border-left-color: var(--accent-blue) !important;
+    color: #60a5fa !important;
+}
+
+/* ============================================
+   TABLES
+   ============================================ */
+.table-responsive {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.table {
+    color: var(--text-primary) !important;
+    margin-bottom: 0;
+}
+
+.table-dark {
+    background: var(--bg-secondary) !important;
+    --bs-table-bg: var(--bg-secondary);
+    --bs-table-striped-bg: var(--bg-tertiary);
+}
+
+    .table-dark thead {
+        background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    }
+
+.table-hover tbody tr {
+    transition: var(--transition);
+    border-bottom: 1px solid rgba(59, 130, 246, 0.1) !important;
+}
+
+    .table-hover tbody tr:hover {
+        background: rgba(59, 130, 246, 0.1) !important;
+        transform: scale(1.005);
+    }
+
+/* ============================================
+   FORMS
+   ============================================ */
+.form-control,
+.form-select {
+    background: var(--bg-elevated) !important;
+    border: 1px solid rgba(59, 130, 246, 0.2) !important;
+    border-radius: 12px;
+    color: var(--text-primary) !important;
+    padding: 0.8rem 1rem;
+    transition: var(--transition);
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        background: var(--bg-elevated) !important;
+        border-color: var(--accent-blue) !important;
+        box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1) !important;
+        color: var(--text-primary) !important;
+    }
+
+    .form-control::placeholder {
+        color: var(--text-muted);
+    }
+
+.form-label {
+    font-weight: 600;
+    color: var(--text-secondary) !important;
+    margin-bottom: 0.5rem;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background: rgba(26, 31, 46, 0.85) !important;
+    backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(59, 130, 246, 0.15) !important;
+    color: var(--text-secondary) !important;
+}
+
+    footer a {
+        color: var(--accent-blue) !important;
+        transition: var(--transition);
+    }
+
+        footer a:hover {
+            color: var(--accent-purple) !important;
+        }
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.product-card {
+    animation: fadeInUp 0.6s ease-out backwards;
+}
+
+    .product-card:nth-child(1) {
+        animation-delay: 0.1s;
+    }
+
+    .product-card:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+
+    .product-card:nth-child(3) {
+        animation-delay: 0.3s;
+    }
+
+    .product-card:nth-child(4) {
+        animation-delay: 0.4s;
+    }
+
+    .product-card:nth-child(5) {
+        animation-delay: 0.5s;
+    }
+
+    .product-card:nth-child(6) {
+        animation-delay: 0.6s;
+    }
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gradient-primary);
+    border-radius: 10px;
+    border: 2px solid var(--bg-secondary);
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+    }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .hero-gradient {
+        padding: 2.5rem 1.5rem !important;
+        border-radius: 24px !important;
+    }
+
+    .img-wrapper {
+        height: 200px;
+    }
+
+    .product-card:hover {
+        transform: translateY(-8px) scale(1.01);
+    }
+}

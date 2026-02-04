@@ -1,0 +1,532 @@
+﻿@model IEnumerable<OnlineStore.Domain.Product>
+
+@{
+    ViewData["Title"] = "FutureTech Pro";
+}
+
+@* Premium Error Alert with Animation *@
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show border-0 shadow-lg rounded-4 mb-4 error-alert" role="alert">
+        <div class="d-flex align-items-center">
+            <div class="error-icon-wrapper me-3">
+                <i class="bi bi-exclamation-octagon-fill fs-3"></i>
+            </div>
+            <div>
+                <strong class="d-block mb-1">Connection Issue</strong>
+                <span class="text-muted small">@TempData["Error"]</span>
+            </div>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@* Next-Gen Hero Section *@
+<div class="hero-gradient text-center mb-5 position-relative">
+    <div class="hero-content position-relative">
+        <div class="floating-badge mb-3">
+            <span class="badge-premium">
+                <i class="bi bi-stars me-1"></i>
+                EST. 2026
+            </span>
+        </div>
+        
+        <h1 class="hero-title mb-3">
+            The Future of 
+            <span class="text-gradient-animated">Innovation</span>
+        </h1>
+        
+        <p class="hero-subtitle mx-auto mb-4">
+            Discover our meticulously curated collection of high-performance electronics and next-gen gadgets designed for tomorrow.
+        </p>
+        
+        @if (ViewBag.CartCount > 0)
+        {
+            <a asp-action="Cart" class="btn-hero shadow-lg">
+                <span class="btn-hero-icon">
+                    <i class="bi bi-bag-check-fill"></i>
+                </span>
+                <span class="btn-hero-text">
+                    Review Cart <span class="cart-badge">@ViewBag.CartCount</span>
+                </span>
+                <span class="btn-hero-shimmer"></span>
+            </a>
+        }
+        else
+        {
+            <div class="explore-hint">
+                <i class="bi bi-arrow-down animate-bounce"></i>
+                <span class="ms-2 text-muted">Explore our collection below</span>
+            </div>
+        }
+    </div>
+    
+    @* Decorative Elements *@
+    <div class="hero-decoration hero-decoration-1"></div>
+    <div class="hero-decoration hero-decoration-2"></div>
+</div>
+
+@* Product Grid with Enhanced Cards *@
+<div class="container px-0">
+    @if (Model != null && Model.Any())
+    {
+        <div class="section-header mb-4">
+            <h2 class="section-title">
+                <span class="section-line"></span>
+                Featured Products
+                <span class="section-line"></span>
+            </h2>
+            <p class="section-subtitle text-muted">Handpicked technology for the modern era</p>
+        </div>
+    }
+    
+    <div class="row g-4">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var item in Model)
+            {
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                    <div class="card h-100 product-card">
+                        @* Premium Image Wrapper *@
+                        <div class="img-wrapper position-relative">
+                            <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "https://placehold.co/600x400?text=Electronics" : item.ImageUrl)" 
+                                 alt="@item.Name" 
+                                 loading="lazy">
+                            
+                            @* Quick View Overlay *@
+                            <div class="quick-view-overlay">
+                                <a asp-action="Details" asp-route-id="@item.Id" class="quick-view-btn">
+                                    <i class="bi bi-eye"></i> Quick View
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="card-body d-flex flex-column px-4 pb-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge-category">
+                                    <i class="bi bi-tag-fill me-1"></i>
+                                    @item.Category
+                                </span>
+                                <span class="price-tag">$@item.Price</span>
+                            </div>
+                            
+                            <h5 class="product-name mb-2">@item.Name</h5>
+                            <p class="card-text text-muted small mb-3 flex-grow-1">
+                                Experience professional-grade @item.Category.ToLower() designed for 2026 and beyond.
+                            </p>
+
+                            @* Rating Display (Mock) *@
+                            <div class="product-rating mb-3">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-half text-warning"></i>
+                                <span class="ms-2 text-muted small">(4.5)</span>
+                            </div>
+
+                            <div class="mt-auto pt-3 border-top action-buttons">
+                                <div class="d-flex gap-2">
+                                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-outline-dark rounded-pill flex-grow-1 fw-bold btn-sm">
+                                        <i class="bi bi-info-circle me-1"></i>
+                                        Details
+                                    </a>
+                                    <form asp-controller="Home" asp-action="AddToCart" method="post" class="flex-grow-1">
+                                        <input type="hidden" name="productId" value="@item.Id" />
+                                        <button type="submit" class="buy-button w-100 btn-sm">
+                                            <i class="bi bi-cart-plus me-1"></i>
+                                            Add
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        @* Product Card Glow Effect *@
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <div class="empty-state">
+                    <div class="empty-state-icon">
+                        <i class="bi bi-box-seam"></i>
+                    </div>
+                    <h3 class="empty-state-title mt-4">Inventory Empty</h3>
+                    <p class="empty-state-text">Our warehouse is currently refreshing. Check back in a few minutes.</p>
+                    <div class="loading-dots mt-3">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@* Enhanced Styling - FIXED @@ for Razor *@
+<style>
+    /* ============================================
+       HERO SECTION ENHANCEMENTS
+       ============================================ */
+    .hero-content {
+        z-index: 2;
+    }
+    
+    .floating-badge {
+        animation: float 3s ease-in-out infinite;
+    }
+    
+    @@keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+    
+    .badge-premium {
+        display: inline-flex;
+        align-items: center;
+        background: linear-gradient(135deg, rgba(37, 99, 235, 0.15) 0%, rgba(124, 58, 237, 0.15) 100%);
+        color: #2563eb;
+        padding: 10px 24px;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        border: 2px solid rgba(37, 99, 235, 0.3);
+        box-shadow: 0 8px 16px rgba(37, 99, 235, 0.2);
+    }
+    
+    .hero-title {
+        font-size: clamp(2.5rem, 5vw, 4rem);
+        font-weight: 900;
+        color: #0f172a;
+        letter-spacing: -0.04em;
+        line-height: 1.1;
+    }
+    
+    .text-gradient-animated {
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #2563eb 100%);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: gradient-shift 3s ease infinite;
+    }
+    
+    @@keyframes gradient-shift {
+        0%, 100% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+    }
+    
+    .hero-subtitle {
+        max-width: 700px;
+        font-size: 1.15rem;
+        color: #475569;
+        line-height: 1.7;
+    }
+    
+    .btn-hero {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: white;
+        padding: 16px 36px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        text-decoration: none;
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        position: relative;
+        overflow: hidden;
+        border: 2px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .btn-hero-icon {
+        font-size: 1.3rem;
+        color: #fbbf24;
+    }
+    
+    .cart-badge {
+        display: inline-block;
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        padding: 2px 10px;
+        border-radius: 12px;
+        font-size: 0.85rem;
+        margin-left: 6px;
+    }
+    
+    .btn-hero-shimmer {
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    }
+    
+    .btn-hero:hover {
+        transform: translateY(-4px) scale(1.05);
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.3);
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+    }
+    
+    .btn-hero:hover .btn-hero-shimmer {
+        animation: shimmer 1.5s infinite;
+    }
+    
+    @@keyframes shimmer {
+        0% { left: -100%; }
+        100% { left: 100%; }
+    }
+    
+    .explore-hint {
+        margin-top: 2rem;
+        opacity: 0.7;
+    }
+    
+    .animate-bounce {
+        animation: bounce 2s infinite;
+    }
+    
+    @@keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(10px); }
+    }
+    
+    /* Hero Decorations */
+    .hero-decoration {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.15;
+        z-index: 1;
+    }
+    
+    .hero-decoration-1 {
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, #2563eb 0%, transparent 70%);
+        top: -100px;
+        right: -100px;
+        animation: pulse 4s ease-in-out infinite;
+    }
+    
+    .hero-decoration-2 {
+        width: 200px;
+        height: 200px;
+        background: radial-gradient(circle, #7c3aed 0%, transparent 70%);
+        bottom: -50px;
+        left: -50px;
+        animation: pulse 4s ease-in-out infinite 2s;
+    }
+    
+    @@keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.15; }
+        50% { transform: scale(1.2); opacity: 0.25; }
+    }
+    
+    /* ============================================
+       SECTION HEADERS
+       ============================================ */
+    .section-header {
+        text-align: center;
+    }
+    
+    .section-title {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        font-size: 2rem;
+        font-weight: 800;
+        color: #0f172a;
+        margin-bottom: 0.5rem;
+    }
+    
+    .section-line {
+        width: 60px;
+        height: 3px;
+        background: linear-gradient(90deg, transparent, #2563eb, transparent);
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        margin-bottom: 0;
+    }
+    
+    /* ============================================
+       ENHANCED PRODUCT CARDS
+       ============================================ */
+    .card-glow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.15), transparent 60%);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        pointer-events: none;
+        border-radius: 24px;
+    }
+    
+    .product-card:hover .card-glow {
+        opacity: 1;
+    }
+    
+    /* Quick View Overlay */
+    .quick-view-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(8px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        border-radius: 16px;
+    }
+    
+    .product-card:hover .quick-view-overlay {
+        opacity: 1;
+    }
+    
+    .quick-view-btn {
+        background: white;
+        color: #0f172a;
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        transform: scale(0.9);
+        transition: transform 0.3s ease;
+    }
+    
+    .product-card:hover .quick-view-btn {
+        transform: scale(1);
+    }
+    
+    .quick-view-btn:hover {
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        color: white;
+    }
+    
+    /* Product Rating */
+    .product-rating {
+        font-size: 0.9rem;
+    }
+    
+    .product-rating i {
+        font-size: 0.85rem;
+    }
+    
+    /* ============================================
+       EMPTY STATE
+       ============================================ */
+    .empty-state {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(226, 232, 240, 0.6) 100%);
+        backdrop-filter: blur(20px);
+        padding: 5rem 3rem;
+        border-radius: 32px;
+        border: 2px dashed rgba(148, 163, 184, 0.4);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    
+    .empty-state-icon {
+        font-size: 6rem;
+        color: #cbd5e1;
+        opacity: 0.6;
+    }
+    
+    .empty-state-title {
+        font-size: 2rem;
+        font-weight: 800;
+        color: #0f172a;
+    }
+    
+    .empty-state-text {
+        color: #64748b;
+        font-size: 1.1rem;
+    }
+    
+    .loading-dots {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .loading-dots span {
+        width: 12px;
+        height: 12px;
+        background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        border-radius: 50%;
+        animation: dot-pulse 1.4s infinite ease-in-out;
+    }
+    
+    .loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+    .loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+    
+    @@keyframes dot-pulse {
+        0%, 80%, 100% { transform: scale(0); opacity: 0.5; }
+        40% { transform: scale(1); opacity: 1; }
+    }
+    
+    /* ============================================
+       ERROR ALERT ENHANCEMENTS
+       ============================================ */
+    .error-alert {
+        animation: slideInDown 0.5s ease-out;
+    }
+    
+    @@keyframes slideInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .error-icon-wrapper {
+        width: 48px;
+        height: 48px;
+        background: rgba(239, 68, 68, 0.1);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #dc2626;
+    }
+    
+    /* ============================================
+       RESPONSIVE ADJUSTMENTS
+       ============================================ */
+    @@media (max-width: 768px) {
+        .hero-title {
+            font-size: 2rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1rem;
+        }
+        
+        .section-line {
+            width: 40px;
+        }
+        
+        .btn-hero {
+            padding: 14px 28px;
+            font-size: 1rem;
+        }
+    }
+</style>

@@ -1,0 +1,11 @@
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\OnlineStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\OnlineStore.Domain.AssemblyInfoInputs.cache
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\OnlineStore.Domain.AssemblyInfo.cs
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\OnlineStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\bin\Debug\net8.0\OnlineStore.Domain.deps.json
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\bin\Debug\net8.0\OnlineStore.Domain.dll
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\bin\Debug\net8.0\OnlineStore.Domain.pdb
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\OnlineStore.Domain.dll
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\refint\OnlineStore.Domain.dll
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\OnlineStore.Domain.pdb
+C:\Users\qomet\OneDrive\Desktop\asp.net_FINAL\OnlineStoreSolution\OnlineStore.Domain\obj\Debug\net8.0\ref\OnlineStore.Domain.dll

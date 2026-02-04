@@ -1,0 +1,741 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.domain\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|solutionrelative:onlinestore.domain\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.domain\\onlinestore.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|solutionrelative:onlinestore.domain\\onlinestore.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\onlinestore.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\onlinestore.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\onlinestore.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\onlinestore.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117132344_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117132344_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117140018_addtwentyproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117140018_addtwentyproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117141107_addcarttable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117141107_addcarttable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117144202_addorderstable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117144202_addorderstable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260119101717_updateproductimagepaths.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260119101717_updateproductimagepaths.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\storedbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\storedbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260119101717_updateproductimagepaths.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260119101717_updateproductimagepaths.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117144202_addorderstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117144202_addorderstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117141107_addcarttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117141107_addcarttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117140018_addtwentyproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117140018_addtwentyproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260117132344_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260117132344_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\data\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\data\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.domain\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|solutionrelative:onlinestore.domain\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.domain\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|solutionrelative:onlinestore.domain\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\onlinestore.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\onlinestore.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCACFDBE-AF26-4534-9EFD-1D240451514C}|OnlineStore.Domain\\OnlineStore.Domain.csproj|solutionrelative:onlinestore.domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.web\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E5F4BBA-CDE1-81FB-55D3-05445859BAC1}|OnlineStore.Web\\OnlineStore.Web.csproj|solutionrelative:onlinestore.web\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{51FE0D8D-52EF-F2E0-451B-110112D77E00}|OnlineStore.API\\OnlineStore.API.csproj|solutionrelative:onlinestore.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|c:\\users\\qomet\\onedrive\\desktop\\asp.net_final\\onlinestoresolution\\onlinestore.infrastructure\\migrations\\20260122130559_addemailtoorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6210081-3103-4CA8-9683-0F3D144348BF}|OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj|solutionrelative:onlinestore.infrastructure\\migrations\\20260122130559_addemailtoorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Controllers\\CartController.cs",
+              "RelativeToolTip": "OnlineStore.Web\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:14:49.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\Order.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Domain\\Order.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\Order.cs",
+              "RelativeToolTip": "OnlineStore.Domain\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T10:50:09.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OnlineStore.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T14:47:50.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "OnlineStore.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAGQCAAAAAAAAAAAowHgCAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-19T10:23:35.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwEMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:22:49.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.API\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "OnlineStore.API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAE4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T14:13:02.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260122130559_AddEmailToOrders.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260122130559_AddEmailToOrders.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260122130559_AddEmailToOrders.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260122130559_AddEmailToOrders.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260122130559_AddEmailToOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:05:59.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OnlineStore.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\OnlineStore.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-22T10:52:20.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OnlineStore.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\OnlineStore.Domain.csproj",
+              "RelativeDocumentMoniker": "OnlineStore.Domain\\OnlineStore.Domain.csproj",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\OnlineStore.Domain.csproj",
+              "RelativeToolTip": "OnlineStore.Domain\\OnlineStore.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-22T11:42:30.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Home\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Checkout.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Home\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:42:59.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OnlineStore.API.csproj",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\OnlineStore.API.csproj",
+              "RelativeDocumentMoniker": "OnlineStore.API\\OnlineStore.API.csproj",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\OnlineStore.API.csproj",
+              "RelativeToolTip": "OnlineStore.API\\OnlineStore.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-17T13:11:44.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260117132344_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.Designer.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:22:41.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260117140018_AddTwentyProducts.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.Designer.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.Designer.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.Designer.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:22:55.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260117141107_AddCartTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.Designer.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.Designer.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.Designer.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:23:04.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260117144202_AddOrdersTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.Designer.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.Designer.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.Designer.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:23:11.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260119101717_UpdateProductImagePaths.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.Designer.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.Designer.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.Designer.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:23:16.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineStore.API\\Program.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Program.cs",
+              "RelativeToolTip": "OnlineStore.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:20:31.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StoreDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\StoreDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\StoreDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\StoreDbContextModelSnapshot.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\StoreDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:24:19.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T13:42:38.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T13:53:38.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Cart.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Home\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Cart.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Home\\Cart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:21:16.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T12:07:42.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T10:24:47.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260119101717_UpdateProductImagePaths.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260119101717_UpdateProductImagePaths.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:24:13.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260117144202_AddOrdersTable.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117144202_AddOrdersTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:24:09.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260117141107_AddCartTable.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117141107_AddCartTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:24:05.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260117140018_AddTwentyProducts.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117140018_AddTwentyProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:24:01.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260117132344_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Migrations\\20260117132344_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:23:55.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StoreDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Data\\StoreDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Infrastructure\\Data\\StoreDbContext.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Infrastructure\\Data\\StoreDbContext.cs",
+              "RelativeToolTip": "OnlineStore.Infrastructure\\Data\\StoreDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:22:37.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Domain\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\ErrorViewModel.cs",
+              "RelativeToolTip": "OnlineStore.Domain\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:54:01.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\Product.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Domain\\Product.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\Product.cs",
+              "RelativeToolTip": "OnlineStore.Domain\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T10:49:32.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\CartItem.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Domain\\CartItem.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Domain\\CartItem.cs",
+              "RelativeToolTip": "OnlineStore.Domain\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T10:49:49.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OnlineStore.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\OnlineStore.Web.csproj",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\OnlineStore.Web.csproj",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\OnlineStore.Web.csproj",
+              "RelativeToolTip": "OnlineStore.Web\\OnlineStore.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-17T13:35:19.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OnlineStore.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAD4v+AAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:36:32.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "OnlineStore.Web\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T14:49:43.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "OnlineStore.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "OnlineStore.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:28:49.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T10:24:46.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T10:24:30.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineStore.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\appsettings.json",
+              "RelativeToolTip": "OnlineStore.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T13:25:33.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\appsettings.json",
+              "RelativeToolTip": "OnlineStore.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T13:38:16.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwCsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T15:11:52.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:50:22.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Admin\\Create.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:52:50.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "OnlineStore.Web\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.Web\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "OnlineStore.Web\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBZwDcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:53:17.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "OnlineStore.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\qomet\\OneDrive\\Desktop\\asp.net_FINAL\\OnlineStoreSolution\\OnlineStore.API\\appsettings.Development.json",
+              "RelativeToolTip": "OnlineStore.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T13:25:36.498Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
